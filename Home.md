@@ -23,4 +23,4 @@ Note that the tutorials below were not made by NIU Robotics and should therefore
 # Troubleshooting Guides
 
 # Documentation Guides
-* [Documentation Guide](https://github.com/NIURobotics/Tutorials/blob/master/Documentation%20Guide.txt)
+* [Documentation Guide](https://github.com/NIURobotics/NIURoboticsTutorials/blob/master/Documentation%20Guide.txt)
