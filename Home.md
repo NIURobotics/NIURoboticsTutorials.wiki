@@ -18,6 +18,7 @@ Note that the tutorials below were not made by NIU Robotics and should therefore
 
 # Arduino Tutorials
 * [Arduino Website](https://www.arduino.cc/)
+* [NIU Robotics Arduino Guide](https://github.com/NIURobotics/NIURoboticsTutorials/blob/master/Electronics%20-%20Arduinos%2C%20Coding%2C%20and%20Wiring.pptx)
 
 # Troubleshooting Guides
 
