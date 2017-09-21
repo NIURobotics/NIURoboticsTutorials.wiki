@@ -1,7 +1,7 @@
 Welcome to the NIU Robotics libraries wiki! This page contains links to information about the robot code libraries, tutorials (github, arduino, etc), and programming knowledge base (troubleshooting, design ideas, organization tasks).
 
 # Programming Knowledge Base
-* [Programmer Journals](https://github.com/NIURobotics/NIURoboticsTutorials/wiki/Jayson-(2017-Season))
+* [Programmer Journals](https://github.com/NIURobotics/NIURoboticsTutorials/wiki/Programmer-Journals)
 
 # Github Tutorials
 * [Beginner's Guide to Github](https://github.com/NIURobotics/Tutorials/wiki/Beginner's-Guide-to-Github)
