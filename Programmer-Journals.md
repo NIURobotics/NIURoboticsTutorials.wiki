@@ -2,4 +2,4 @@ This page contains links to the journals of NIU Robotics Programmers. Each progr
 
 # Programmers
 * [Jayson Shiau (2017 Season)](https://github.com/NIURobotics/NIURoboticsTutorials/wiki/Jayson-Shiau-(2017-Season))
-* [James Shulgan (2017 Season)](https://github.com/NIURobotics/NIURoboticsTutorials/wiki/James-Shulgan)
+* [James Shulgan (2017 Season)](https://github.com/NIURobotics/NIURoboticsTutorials/wiki/James-Shulgan-(2017-Season))
